@@ -5,6 +5,22 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/) and this project adheres to [Semantic Versioning](http://semver.org).
 
+## [v0.64.34](https://github.com/TraGicCode/busly-cli/tree/v0.64.34) - 2026-12-03
+
+[Full Changelog](https://github.com/TraGicCode/busly-cli/compare/v0.64.33...v0.64.34)
+
+### Fixed
+
+- Bump NUnit3TestAdapter from 6.3.1 to 6.4.0 [#606](https://github.com/TraGicCode/busly-cli/pull/606) ([dependabot](https://github.com/dependabot))
+- Bump NServiceBus.Transport.SqlServer from 9.2.0 to 9.3.0 [#605](https://github.com/TraGicCode/busly-cli/pull/605) ([dependabot](https://github.com/dependabot))
+- Bump NServiceBus.Transport.PostgreSql from 9.2.0 to 9.3.0 [#604](https://github.com/TraGicCode/busly-cli/pull/604) ([dependabot](https://github.com/dependabot))
+- Bump ws from 8.21.0 to 8.23.1 in /website [#603](https://github.com/TraGicCode/busly-cli/pull/603) ([dependabot](https://github.com/dependabot))
+- Bump cross-spawn from 7.0.6 to 7.1.2 in /website [#602](https://github.com/TraGicCode/busly-cli/pull/602) ([dependabot](https://github.com/dependabot))
+- Bump webpack-dev-middleware from 7.4.5 to 7.4.6 in /website [#601](https://github.com/TraGicCode/busly-cli/pull/601) ([dependabot](https://github.com/dependabot))
+- Bump terser from 5.44.0 to 5.51.4 in /website [#600](https://github.com/TraGicCode/busly-cli/pull/600) ([dependabot](https://github.com/dependabot))
+- Bump http-proxy-middleware from 2.0.10 to 2.0.12 in /website [#599](https://github.com/TraGicCode/busly-cli/pull/599) ([dependabot](https://github.com/dependabot))
+- Bump NServiceBus.Transport.AzureServiceBus from 6.5.2 to 6.6.2 [#598](https://github.com/TraGicCode/busly-cli/pull/598) ([dependabot](https://github.com/dependabot))
+
 ## [v0.64.33](https://github.com/TraGicCode/busly-cli/tree/v0.64.33) - 2026-11-28
 
 [Full Changelog](https://github.com/TraGicCode/busly-cli/compare/v0.64.32...v0.64.33)
