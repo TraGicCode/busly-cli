@@ -5,6 +5,22 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/) and this project adheres to [Semantic Versioning](http://semver.org).
 
+## [v0.64.35](https://github.com/TraGicCode/busly-cli/tree/v0.64.35) - 2026-12-15
+
+[Full Changelog](https://github.com/TraGicCode/busly-cli/compare/v0.64.34...v0.64.35)
+
+### Fixed
+
+- Bump System.Security.Cryptography.Pkcs from 11.0.0 to 11.0.1 [#618](https://github.com/TraGicCode/busly-cli/pull/618) ([dependabot](https://github.com/dependabot))
+- Bump Microsoft.Extensions.Http from 10.0.14 to 11.0.1 [#617](https://github.com/TraGicCode/busly-cli/pull/617) ([dependabot](https://github.com/dependabot))
+- Bump cake.tool from 7.0.0 to 7.1.0 [#616](https://github.com/TraGicCode/busly-cli/pull/616) ([dependabot](https://github.com/dependabot))
+- Bump dotnet-sdk from 11.0.100 to 11.0.101 [#615](https://github.com/TraGicCode/busly-cli/pull/615) ([dependabot](https://github.com/dependabot))
+- Bump Spectre.Console.Cli.Extensions.DependencyInjection from 0.34.0 to 0.35.0 [#614](https://github.com/TraGicCode/busly-cli/pull/614) ([dependabot](https://github.com/dependabot))
+- Bump NServiceBus from 10.2.10 to 10.2.11 [#613](https://github.com/TraGicCode/busly-cli/pull/613) ([dependabot](https://github.com/dependabot))
+- Bump Microsoft.NET.Test.Sdk from 18.12.0 to 18.13.0 [#612](https://github.com/TraGicCode/busly-cli/pull/612) ([dependabot](https://github.com/dependabot))
+- Bump Microsoft.Extensions.DependencyInjection and Microsoft.Extensions.DependencyInjection.Abstractions [#609](https://github.com/TraGicCode/busly-cli/pull/609) ([dependabot](https://github.com/dependabot))
+- Bump YamlDotNet from 18.1.0 to 18.1.1 [#608](https://github.com/TraGicCode/busly-cli/pull/608) ([dependabot](https://github.com/dependabot))
+
 ## [v0.64.34](https://github.com/TraGicCode/busly-cli/tree/v0.64.34) - 2026-12-03
 
 [Full Changelog](https://github.com/TraGicCode/busly-cli/compare/v0.64.33...v0.64.34)
