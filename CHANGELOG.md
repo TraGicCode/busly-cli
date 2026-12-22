@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/) and this project adheres to [Semantic Versioning](http://semver.org).
 
+## [v0.64.36](https://github.com/TraGicCode/busly-cli/tree/v0.64.36) - 2026-12-22
+
+[Full Changelog](https://github.com/TraGicCode/busly-cli/compare/v0.64.35...v0.64.36)
+
+### Fixed
+
+- Bump YamlDotNet from 18.1.1 to 18.1.2 [#622](https://github.com/TraGicCode/busly-cli/pull/622) ([dependabot](https://github.com/dependabot))
+- Bump semver from 6.3.1 to 6.3.2 in /website [#621](https://github.com/TraGicCode/busly-cli/pull/621) ([dependabot](https://github.com/dependabot))
+- Bump NUnit.Analyzers from 4.15.0 to 4.16.0 [#620](https://github.com/TraGicCode/busly-cli/pull/620) ([dependabot](https://github.com/dependabot))
+
 ## [v0.64.35](https://github.com/TraGicCode/busly-cli/tree/v0.64.35) - 2026-12-15
 
 [Full Changelog](https://github.com/TraGicCode/busly-cli/compare/v0.64.34...v0.64.35)
